@@ -32,6 +32,7 @@ It never sends anything. You read the draft, fix it, and decide.
 4. Put your own skills in `profile.md`. Do not include your phone number, email or address, because the repository is public.
 5. Run `uv run agent.py` again and read the draft letter it saved in `applications/`.
 6. Open the real job post it chose. Compare it with the letter.
+7. Commit and push your change.
 
 Never put your key in `agent.py` and never commit `.env`. The `.gitignore` already protects you.
 
