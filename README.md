@@ -29,6 +29,9 @@ It never sends anything. You read the draft, fix it, and decide.
    ```
    Need `uv`? Install it from [docs.astral.sh/uv](https://docs.astral.sh/uv/getting-started/installation/).
    Need `git`? [git-scm.com/downloads](https://git-scm.com/downloads).
+4. Put your own skills in `profile.md`. Do not include your phone number, email or address, because the repository is public.
+5. Run `uv run agent.py` again and read the draft letter it saved in `applications/`.
+6. Open the real job post it chose. Compare it with the letter.
 
 Never put your key in `agent.py` and never commit `.env`. The `.gitignore` already protects you.
 

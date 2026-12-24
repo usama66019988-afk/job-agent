@@ -1,0 +1,3 @@
+# What the agent chose, and what it got wrong
+
+The agent chose Sortitt's Full-Stack Software Engineer (MERN + Next.js + OpenAI + AWS) role, which it found on himalayas.app and which closely matches my stack. Its letter left out AWS, Tailwind CSS and Material UI, even though the post asks for all three and they are in my profile. It also skipped Equigenix, my MERN + TypeScript project on AWS and the best match for this job. It wrongly described the job as joining "Sortitt's full-stack team", when Sortitt is an agency hiring for a UK client. Finally, it never mentioned that the post asks for 3+ years (I have about 2), or for GraphQL, AWS Lambda and RDS, which I don't have.
